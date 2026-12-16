@@ -2,11 +2,6 @@
   <img src="assets/banner.svg" width="100%" alt="Mario Freire Barambio · Ingeniero de software · A Coruña">
 </p>
 
-<h3 align="center">Hola, soy Mario</h3>
-<p align="center"><i>Ingeniero de software full-stack · A Coruña</i></p>
-
-<br>
-
 Graduado en Ingeniería Informática por la UDC y en la recta final del Máster en Ingeniería Informática. Me gusta formar parte de todo el proceso de crear una aplicación, desde el análisis y el diseño hasta el despliegue, y explorar cómo la inteligencia artificial puede mejorar lo que construyo.
 
 - Terminando mi TFM, **MindBalance**, una aplicación web de bienestar emocional con IA.
