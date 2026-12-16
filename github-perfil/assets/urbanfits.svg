@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1c31"/><stop offset="1" stop-color="#2e2540"/></linearGradient>
+<radialGradient id="glow" cx=".78" cy=".15" r=".6"><stop offset="0" stop-color="#f2b84b" stop-opacity=".16"/><stop offset="1" stop-color="#f2b84b" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".07"/></pattern>
+<clipPath id="card"><rect width="600" height="340" rx="16"/></clipPath></defs>
+<style>
+.soon{animation:fl 5s ease-in-out infinite}@keyframes fl{0%,100%{transform:translate(420px,150px)}50%{transform:translate(420px,143px)}}
+.heart{transform-box:fill-box;transform-origin:center;animation:pop 6s ease-in-out infinite}
+@keyframes pop{0%,30%{transform:scale(1)}36%{transform:scale(1.45)}42%,100%{transform:scale(1)}}
+.c1{animation:c1 6s infinite}.c2{opacity:0;animation:c2 6s infinite}
+@keyframes c1{0%,33%{opacity:1}36%,95%{opacity:0}100%{opacity:1}}
+@keyframes c2{0%,33%{opacity:0}36%,95%{opacity:1}100%{opacity:0}}
+.toast{opacity:0;animation:toast 6s ease-in-out infinite}
+@keyframes toast{0%,60%{opacity:0;transform:translateY(14px)}66%,88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(14px)}}
+.p1{transform-box:fill-box;animation:lift 6s ease-in-out infinite}
+@keyframes lift{0%,52%,100%{translate:0 0}58%,80%{translate:0 -6px}}
+</style>
+<g clip-path="url(#card)">
+<rect width="600" height="340" fill="url(#bg)"/><rect width="600" height="340" fill="url(#dots)"/><rect width="600" height="340" fill="url(#glow)"/>
+<g>
+<rect x="40" y="34" width="430" height="272" rx="12" fill="#f7f5fa"/>
+<path d="M40,46 a12,12 0 0 1 12,-12 h406 a12,12 0 0 1 12,12 v18 h-430 z" fill="#e7e2ee"/>
+<circle cx="56" cy="49" r="4" fill="#ef6a5e"/><circle cx="69" cy="49" r="4" fill="#f5bf4f"/><circle cx="82" cy="49" r="4" fill="#61c454"/>
+<rect x="100" y="41" width="160" height="16" rx="8" fill="#fff"/><text x="112" y="53" font-size="9" fill="#8a849c">urbanfits.shop</text>
+<text x="64" y="88" font-size="15" font-weight="800" fill="#24203a" letter-spacing="-.3">UrbanFits</text>
+<text x="230" y="87" font-size="10" fill="#7a7390">Novedades</text><text x="292" y="87" font-size="10" fill="#7a7390">Diseñadores</text>
+<text x="362" y="87" font-size="10" font-weight="700" fill="#6a5a9a">Coming Soon</text>
+<rect x="64" y="100" width="382" height="36" rx="8" fill="#24203a"/>
+<text x="78" y="123" font-size="12" font-weight="700" fill="#f7f5fa">Colección de invierno</text>
+<rect x="360" y="109" width="72" height="18" rx="9" fill="#f2b84b"/><text x="396" y="122" font-size="9" font-weight="700" fill="#24203a" text-anchor="middle">Ver marcas →</text>
+<g transform="translate(64.0,146)" class="p0"><rect width="118.0" height="128" rx="10" fill="#ffffff" stroke="#e7e2ee"/>
+<rect x="8" y="8" width="102.0" height="74" rx="7" fill="#e9dfd0"/><g transform="translate(42.0,18) scale(.85)"><path d="M12 6Q20 0 28 6L38 12 34 22 31 20V42H9V20L6 22 2 12Z" fill="#8a6a48"/><path d="M15 6Q20 13 25 6M14 32h12" stroke="#00000030" stroke-width="1.6" fill="none"/></g>
+<text x="10" y="100" font-size="10.5" font-weight="600" fill="#24203a">Sudadera Orzán</text><text x="10" y="117" font-size="10" fill="#7a7390">42 €</text></g><g transform="translate(196.0,146)" class="p1"><rect width="118.0" height="128" rx="10" fill="#ffffff" stroke="#e7e2ee"/>
+<rect x="8" y="8" width="102.0" height="74" rx="7" fill="#d9e2d5"/><g transform="translate(42.0,18) scale(.85)"><path d="M13 4Q20 9 27 4L38 10 34 18 30 16V42H10V16L6 18 2 10Z" fill="#4f6b4a"/></g>
+<text x="10" y="100" font-size="10.5" font-weight="600" fill="#24203a">Camiseta Rías</text><text x="10" y="117" font-size="10" fill="#7a7390">24 €</text></g><g transform="translate(328.0,146)" class="p2"><rect width="118.0" height="128" rx="10" fill="#ffffff" stroke="#e7e2ee"/>
+<rect x="8" y="8" width="102.0" height="74" rx="7" fill="#e2ddef"/><g transform="translate(42.0,18) scale(.85)"><path d="M13 4Q20 8 27 4L36 9 39 34H33L31 18V42H9V18L7 34H1L4 9Z" fill="#6a5a9a"/><path d="M20 8V42" stroke="#00000035" stroke-width="1.4"/></g>
+<text x="10" y="100" font-size="10.5" font-weight="600" fill="#24203a">Chaqueta Breixo</text><text x="10" y="117" font-size="10" fill="#7a7390">79 €</text></g>
+</g><g class="soon" transform="translate(420,150)">
+<rect width="150" height="150" rx="14" fill="#efeaf6"/>
+<rect x="12" y="12" width="76" height="18" rx="9" fill="#24203a"/><text x="50" y="25" font-size="9" font-weight="700" fill="#f7f5fa" text-anchor="middle">Coming Soon</text>
+<rect x="12" y="38" width="126" height="64" rx="9" fill="#e2ddef"/><g transform="translate(59,46) scale(.95)"><path d="M15 3H25L24 12 33 42H7L16 12Z" fill="#6a5a9a"/><path d="M16 12h8" stroke="#00000035" stroke-width="1.6"/></g>
+<g transform="translate(26,124)"><g class="heart"><path d="M0,5 C-6,-1 -10,-5 -6,-9 C-3,-12 0,-9 0,-7 C0,-9 3,-12 6,-9 C10,-5 6,-1 0,5Z" fill="#e0445a"/></g></g>
+<text x="40" y="128" font-size="12" font-weight="700" fill="#24203a"><tspan class="c1">127</tspan></text>
+<text x="40" y="128" font-size="12" font-weight="700" fill="#e0445a" class="c2">128</text>
+<g transform="translate(84,118)"><path d="M0,0 h14 v9 h-8 l-4,4 v-4 h-2z" fill="none" stroke="#7a7390" stroke-width="1.6" stroke-linejoin="round"/></g>
+<text x="104" y="128" font-size="12" fill="#7a7390">24</text>
+</g><g class="toast"><rect x="64" y="276" width="160" height="34" rx="17" fill="#24203a"/>
+<circle cx="84" cy="293" r="9" fill="#7fd4a8"/><path d="M80,293 l3,3 5,-6" stroke="#24203a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="100" y="297" font-size="11" font-weight="600" fill="#f7f5fa">Añadido al carrito</text></g>
+</g></svg>
