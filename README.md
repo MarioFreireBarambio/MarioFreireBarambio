@@ -1,6 +1,6 @@
 <img src="banner.png" alt="Mario Freire Barambio · Ingeniero de software · A Coruña" width="100%">
 
-### Hola, soy Mario 👋
+### Hola, soy Mario
 
 Ingeniero de software full-stack de A Coruña. Graduado en Ingeniería Informática por la UDC y en la recta final del Máster en Ingeniería Informática (MUEI).
 
