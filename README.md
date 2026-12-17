@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/perfil.svg" width="100%" alt="Mario Freire Barambio · Ingeniero de software full-stack en A Coruña. Graduado en Ingeniería Informática (UDC) y terminando el Máster en Ingeniería Informática. Proyectos: MindBalance (TFM), aplicación web de bienestar emocional con IA; UrbanFits (TFG), marketplace para marcas de ropa emergentes. Stack: Java, Spring Boot, React, PostgreSQL, Docker.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" width="100%" alt="Mario Freire Barambio · Ingeniero de software full-stack en A Coruña. Graduado en Ingeniería Informática (UDC) y terminando el Máster en Ingeniería Informática. Proyectos: MindBalance (TFM), diario personal con IA; UrbanFits (TFG), marketplace para marcas de ropa emergentes. Stack: Java, Spring Boot, React, PostgreSQL, Docker.">
+  </picture>
 </p>
 
 <p align="center">
