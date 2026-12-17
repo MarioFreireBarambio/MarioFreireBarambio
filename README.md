@@ -6,8 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://mariofreirebarambio.github.io/cv-html/"><img src="assets/btn-portfolio-v2.svg" height="44" alt="Portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/mario-freire-barambio/"><img src="assets/btn-linkedin-v2.svg" height="44" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:freirebarambiomario@gmail.com"><img src="assets/btn-email-v2.svg" height="44" alt="Email"></a>&nbsp;
-  <a href="https://mariofreirebarambio.github.io/cv-html/cv.pdf"><img src="assets/btn-cv-v2.svg" height="44" alt="Descargar CV"></a>
+  <img src="assets/sec-contacto.svg" width="440" alt="Contacto">
+</p>
+
+<p align="center">
+  <a href="https://mariofreirebarambio.github.io/cv-html/"><img src="assets/btn-portfolio-v2.svg" height="42" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/mario-freire-barambio/"><img src="assets/btn-linkedin-v2.svg" height="42" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:freirebarambiomario@gmail.com"><img src="assets/btn-email-v2.svg" height="42" alt="Email"></a>&nbsp;
+  <a href="https://mariofreirebarambio.github.io/cv-html/cv.pdf"><img src="assets/btn-cv-v2.svg" height="42" alt="Descargar CV"></a>
 </p>

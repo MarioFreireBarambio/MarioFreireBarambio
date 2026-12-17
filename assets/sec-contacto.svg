@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="30" viewBox="0 0 460 30" role="img" aria-label="05 · Contacto">
+  <style>
+    .ln{stroke:#e7e1d7;stroke-width:1}
+    .n{fill:#a7613f;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:15px}
+    .t{fill:#716b62;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;font-weight:600;letter-spacing:0.16em}
+    @media (prefers-color-scheme:dark){.ln{stroke:#2a313c}.n{fill:#d08a63}.t{fill:#9aa2ad}}
+  </style>
+  <line class="ln" x1="0" y1="15" x2="170" y2="15"/>
+  <line class="ln" x1="290" y1="15" x2="460" y2="15"/>
+  <text x="230" y="19.5" text-anchor="middle"><tspan class="n">05</tspan><tspan class="t" dx="7">· CONTACTO</tspan></text>
+</svg>
