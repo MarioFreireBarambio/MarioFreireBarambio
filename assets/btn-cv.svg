@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="184" height="44" viewBox="0 0 184 44" role="img" aria-label="Descargar CV">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="38" viewBox="0 0 160 38" role="img" aria-label="Descargar CV">
   <style>
-    .bg{fill:#ffffff;stroke:#e7e1d7;stroke-width:1}
-    .fg{fill:#2a2723}
-    .st{stroke:#2a2723;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-    text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:500}
+    .bg{fill:#ffffff;stroke:#e7e1d7;stroke-width:1}.fg{fill:#2a2723}
+    .st{stroke:#2a2723;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13.5px;font-weight:500}
     @media (prefers-color-scheme:dark){.bg{fill:#1c222c;stroke:#2a313c}.fg{fill:#e6e3dc}.st{stroke:#e6e3dc}}
   </style>
-  <rect class="bg" x="0.5" y="0.5" width="183" height="43" rx="11"/>
-  <g class="st" transform="translate(18,13)"><path d="M9 0v12M4 8l5 5 5-5M1 17h16"/></g>
-  <text class="fg" x="44" y="27.5">Descargar CV</text>
+  <rect class="bg" x="0.5" y="0.5" width="159" height="37" rx="9"/>
+  <g class="st" transform="translate(16,11)"><path d="M8 0v11M3.5 7l4.5 4.5L12.5 7M1 15h14"/></g>
+  <text class="fg" x="39" y="23.5">Descargar CV</text>
 </svg>
